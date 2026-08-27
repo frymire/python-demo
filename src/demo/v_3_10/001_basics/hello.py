@@ -15,7 +15,7 @@ print("Hello,", "world.")
 from sys import stdout
 write = stdout.write
 write("foo")
-print("bar", end="") # use the end parameter as an alternative way to skip the newline
+print("bar", end="")  # use the end parameter as an alternative way to skip the newline
 write(" hi")
 print()
 

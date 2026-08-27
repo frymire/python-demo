@@ -1,7 +1,7 @@
 import xml.dom.minidom
 
 # Open XML document using minidom parser
-DOMTree = xml.dom.minidom.parse("../../../resources/movies.xml")
+DOMTree = xml.dom.minidom.parse("../../../../resources/movies.xml")
 collection = DOMTree.documentElement
 if collection.hasAttribute("shelf"):
     print(f'\nRoot element: {collection.getAttribute("shelf")}')
