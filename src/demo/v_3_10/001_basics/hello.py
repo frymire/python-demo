@@ -26,8 +26,8 @@ print(mole / 6.02)
 print(me)
 
 # Python uses float division by default
-print(3/5) # 0.6
-print(3//5) # integer division, returns 0
+print(3/5)  # 0.6
+print(3//5)  # integer division, returns 0
 
 # You can also assign multiple variables to a common value
 a = b = c = 1
@@ -51,10 +51,10 @@ b = 20
 # Since integers in Python are immutable, Python caches small integers to improve performance.
 # In this case, both a and b are assigned the same integer value, which is within the range of
 # cached small integers, so they refer to the same object.
-print(a is b) # True
-print(id(a) == id(b)) # True, since a and b refer to the same object
+print(a is b)  # True
+print(id(a) == id(b))  # True, since a and b refer to the same object
 
 # Now update b...
 b = 30
-print(a is b) # False, b now points to a different immutable int instance
-print(a is not b) # True, same reason
+print(a is b)  # False, b now points to a different immutable int instance
+print(a is not b)  # True, same reason
